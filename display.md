@@ -1,3 +1,5 @@
+English | [日本語](display-ja)
+
 # Display
 
 ![Lahan at 16:9 and 6x the PS1 resolution](https://github.com/EtherAura/xenogears-pc/raw/main/docs/img/display.png)
