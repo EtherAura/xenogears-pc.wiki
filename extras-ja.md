@@ -36,7 +36,7 @@
 
 ![ギアのアニメーションプログラム](https://github.com/EtherAura/xenogears-pc/raw/main/docs/img/extras-animations.png)
 
-アニメーション（Animations）: ギアのプログラム、バトリングのクリップ、フィールドの MIMe ターゲット。
+アニメーション（Animations）: ギアのプログラム、バトリングのクリップ、フィールドの MIMe ターゲット。終わるクリップは、最後のポーズを約 1 秒保ってからもう一度再生します。ゲームがループさせるクリップは、止まらずに繰り返します。
 
 ![バトルエフェクト](https://github.com/EtherAura/xenogears-pc/raw/main/docs/img/extras-battlefx.webp)
 
