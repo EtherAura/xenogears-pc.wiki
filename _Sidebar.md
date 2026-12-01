@@ -5,7 +5,7 @@
 - [Display](display)
 - [Gameplay](gameplay)
 - [Bug fixes](bugfixes)
-- [Translations](translations)
+- [Translations and mods](translations)
 - [Packs](packs)
 - [Extras](extras)
 
@@ -16,6 +16,6 @@
 - [画面表示](display-ja)
 - [ゲームプレイ](gameplay-ja)
 - [不具合の修正](bugfixes-ja)
-- [翻訳](translations-ja)
+- [翻訳と MOD](translations-ja)
 - [パック](packs-ja)
 - [おまけ](extras-ja)
