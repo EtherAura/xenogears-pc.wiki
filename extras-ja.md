@@ -92,6 +92,7 @@
 
 **ツール → 書き出し（Exports）** には、今の書き出しフォルダが表示されます。ここから別のフォルダを選んだり、標準に戻したり、フォルダを開いたりできます。
 
+<a id="battle-arena"></a>
 ## バトル闘技場（Battle arena）
 
 ![F1 → おまけ](https://github.com/EtherAura/xenogears-pc/raw/main/docs/img/extras-f1.png)

@@ -18,6 +18,7 @@ like the PlayStation version.
 
 | page | what it covers |
 |---|---|
+| [FAQ](faq) | Installation, saves, mods, enhancements and the port’s approach to preservation |
 | [Building](building) | What you need, the build steps, the first start, the Enhanced engine and the Windows build |
 | [Android](android) | Installing the APK: checking its signature, the disc folder, developer verification |
 | [Display](display) | Widescreen, higher resolutions and filters, smoothed motion, the performance overlay |
